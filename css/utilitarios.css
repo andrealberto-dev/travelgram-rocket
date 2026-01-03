@@ -1,0 +1,61 @@
+/* === Paleta de Cores Travelgram === */
+:root {
+  --brand-color: #ef5f4c;
+  --background-color: #ffffff;
+  --surface-color: #f5f5f5;
+  --skeleton-color: #d9d9d9;
+  --shape-transparency: rgba(255, 255, 255, 0.56);
+  --text-color-primary: #313131;
+  --text-color-secondary: #6c6c6c;
+}
+
+/* === Classes utilitárias de cores === */
+.bg-brand {
+  background-color: var(--brand-color);
+}
+
+.bg-background {
+  background-color: var(--background-color);
+}
+
+.bg-surface {
+  background-color: var(--surface-color);
+}
+
+.bg-skeleton {
+  background-color: var(--skeleton-color);
+}
+
+.bg-shape-transparency {
+  background-color: var(--shape-transparency);
+}
+
+.text-primary {
+  color: var(--text-color-primary);
+}
+
+.text-secondary {
+  color: var(--text-color-secondary);
+}
+
+/* === Tipografia Travelgram === */
+.heading1 {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 32px;
+  line-height: 125%;
+  font-weight: 700;
+}
+
+.paragraph-md {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 170%;
+  font-weight: 400;
+}
+
+.paragraph-sm {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 170%;
+  font-weight: 400;
+}
